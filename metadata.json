@@ -1,0 +1,8 @@
+{
+  "name": "男友相机 AI",
+  "description": "一款基于 AI 的相机应用，可根据环境建议最佳摄影姿势。",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
